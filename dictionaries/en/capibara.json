@@ -1,0 +1,22 @@
+{
+  "animal": "Capybara",
+  "scientific_name": "Hydrochoerus hydrochaeris",
+  "classification": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Rodentia",
+    "family": "Caviidae"
+  },
+  "habitat": "Near bodies of water such as rivers, lakes, swamps, and marshes in South America.",
+  "diet": "Herbivore – mainly grasses and aquatic plants.",
+  "size": {
+    "length_cm": "100-130",
+    "weight_kg": "35-66"
+  },
+  "behavior": {
+    "social_structure": "Lives in groups, often 10–20 individuals.",
+    "temperament": "Gentle, social, and semi-aquatic."
+  },
+  "fun_fact": "The capybara is the largest rodent in the world."
+}

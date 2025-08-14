@@ -1,0 +1,57 @@
+{
+  "name": "translator",
+  "version": "1.0.0",
+  "description": "A Node.js script that automatically translates JSON dictionary files from English to other languages using OpenAI's ChatGPT API.",
+  "main": "translate.js",
+  "type": "module",
+  "keywords": [
+    "translation",
+    "i18n",
+    "openai",
+    "chatgpt",
+    "json",
+    "dictionary",
+    "localization"
+  ],
+  "scripts": {
+    "translate": "node translate.js",
+    "translate:es": "node translate.js es",
+    "translate:fr": "node translate.js fr",
+    "translate:de": "node translate.js de",
+    "translate:it": "node translate.js it",
+    "translate:pt": "node translate.js pt",
+    "translate:hi": "node translate.js hi",
+    "translate:ja": "node translate.js ja",
+    "translate:ko": "node translate.js ko",
+    "translate:zh": "node translate.js zh",
+    "setup": "cp .env.example .env && echo 'Please edit .env file with your OpenAI API key'",
+    "lint": "echo 'No linter configured'",
+    "test": "echo 'No tests specified' && exit 0"
+  },
+  "author": {
+    "name": "Daniel Aquino",
+    "email": ""
+  },
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "openai": "^5.12.2"
+  },
+  "devDependencies": {},
+  "files": [
+    "translate.js",
+    ".env.example",
+    "README.md"
+  ]
+}
